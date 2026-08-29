@@ -1,0 +1,62 @@
+{
+  "Bronze I": {
+    "min": 0,
+    "max": 4
+  },
+  "Bronze II": {
+    "min": 5,
+    "max": 9
+  },
+  "Bronze III": {
+    "min": 10,
+    "max": 14
+  },
+  "Bronze IV": {
+    "min": 15,
+    "max": 19
+  },
+  "Bronze V": {
+    "min": 20,
+    "max": 24
+  },
+  "Silver I": {
+    "min": 25,
+    "max": 29
+  },
+  "Silver II": {
+    "min": 30,
+    "max": 39
+  },
+  "Silver III": {
+    "min": 40,
+    "max": 49
+  },
+  "Gold": {
+    "min": 50,
+    "max": 69
+  },
+  "Platinum": {
+    "min": 70,
+    "max": 99
+  },
+  "Diamond": {
+    "min": 100,
+    "max": 149
+  },
+  "Mythic": {
+    "min": 150,
+    "max": 199
+  },
+  "Ascendant": {
+    "min": 200,
+    "max": 249
+  },
+  "Divine": {
+    "min": 250,
+    "max": 499
+  },
+  "Eternal": {
+    "min": 500,
+    "max": 999999999999999999999999999999999999999999999999999
+  }
+}

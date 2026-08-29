@@ -1,0 +1,27 @@
+{
+  "name": "catbot",
+  "version": "1.0.0",
+  "description": "Simple slash commands bot for JKLM.fun",
+  "main": "index.js",
+  "scripts": {
+    "bot": "node start.js",
+    "create": "node createRoom.js",
+    "rankcalc": "node recalculateRanks.js"
+  },
+  "keywords": [
+    "jklm",
+    "bombparty"
+  ],
+  "author": "tomcat! :3 :3",
+  "license": "ISC",
+  "dependencies": {
+    "discord.js": "^14.20.0",
+    "form-data": "^4.0.3",
+    "node-fetch": "^2.7.0",
+    "safe-regex": "^2.1.1",
+    "sharp": "^0.34.2",
+    "socket.io-client": "^4.8.1",
+    "tunnel": "^0.0.6",
+    "ws": "^8.18.2"
+  }
+}
